@@ -1,0 +1,13 @@
+# Build artifacts
+.runtime_image_build/
+
+# Logs
+*.log
+deployment.log
+
+# Local env
+.env
+.env.*
+
+# OS
+.DS_Store
